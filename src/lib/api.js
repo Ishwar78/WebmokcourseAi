@@ -1,7 +1,7 @@
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
   import.meta.env.VITE_API_URL ||
-  "https://localhost:5055";
+  "https://webmokcourseai.onrender.com";
 
 export const getAdminToken = () =>
   localStorage.getItem("adminToken") ||
