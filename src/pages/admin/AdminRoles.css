@@ -1,0 +1,439 @@
+.admin-roles-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-roles-header,
+.admin-roles-form,
+.admin-roles-list-wrap {
+  background: #0b0c10;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.admin-roles-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #4bd2ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.admin-roles-header h1 {
+  margin: 8px 0 6px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.admin-roles-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.admin-roles-header code {
+  color: #4bd2ff;
+  background: rgba(75, 210, 255, 0.12);
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.admin-roles-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-roles-alert.success {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #6ee7b7;
+}
+
+.admin-roles-alert.error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+}
+
+.admin-roles-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.admin-roles-form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-roles-form-head h2,
+.admin-roles-list-wrap h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-roles-cancel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-roles-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-roles-field span {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.admin-roles-field input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.admin-roles-field input:focus {
+  border-color: #4bd2ff;
+}
+
+.admin-roles-field input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.admin-roles-perms-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-roles-perms-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-roles-perms-head strong {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.admin-roles-perms-head small {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+}
+
+.admin-roles-perms-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-roles-perms-actions button {
+  background: rgba(75, 210, 255, 0.12);
+  border: 1px solid rgba(75, 210, 255, 0.3);
+  color: #4bd2ff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-roles-perms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 10px;
+}
+
+.admin-roles-perm-chip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.admin-roles-perm-chip.checked {
+  background: rgba(75, 210, 255, 0.14);
+  border-color: rgba(75, 210, 255, 0.55);
+  color: #ffffff;
+}
+
+.admin-roles-perm-chip input {
+  accent-color: #4bd2ff;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.admin-roles-super-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: rgba(75, 210, 255, 0.1);
+  border: 1px solid rgba(75, 210, 255, 0.3);
+  color: #9ee8ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-roles-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.admin-roles-active-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-roles-active-toggle input {
+  accent-color: #10b981;
+  width: 16px;
+  height: 16px;
+}
+
+.admin-roles-submit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-roles-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.admin-roles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.admin-roles-empty {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  margin-top: 14px;
+}
+
+.admin-roles-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-roles-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-roles-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-roles-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.admin-roles-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-roles-name-row strong {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.admin-roles-user-info small {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12.5px;
+}
+
+.admin-roles-badge,
+.admin-roles-status,
+.admin-roles-you {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.admin-roles-badge.super {
+  background: rgba(75, 210, 255, 0.16);
+  color: #4bd2ff;
+  border: 1px solid rgba(75, 210, 255, 0.35);
+}
+
+.admin-roles-badge.custom {
+  background: rgba(139, 92, 246, 0.18);
+  color: #c4b5fd;
+  border: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+.admin-roles-status.active {
+  background: rgba(16, 185, 129, 0.15);
+  color: #6ee7b7;
+}
+
+.admin-roles-status.disabled {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+.admin-roles-you {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.admin-roles-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-roles-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  padding: 7px 11px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-roles-icon-btn.danger {
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.3);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.admin-roles-card-perms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.admin-roles-perm-tag {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.admin-roles-perm-tag.all {
+  background: rgba(75, 210, 255, 0.12);
+  border-color: rgba(75, 210, 255, 0.3);
+  color: #9ee8ff;
+}
+
+.admin-roles-perm-tag.none {
+  color: #fca5a5;
+}
+
+@media (max-width: 720px) {
+  .admin-roles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

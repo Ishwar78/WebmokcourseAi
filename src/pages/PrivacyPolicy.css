@@ -1,0 +1,504 @@
+
+/* =========================================
+   PRIVACY POLICY PAGE
+   WEB MOK AI COURSES
+========================================= */
+
+.privacy-page {
+  width: 100%;
+  background: #ffffff;
+  color: #171717;
+  font-family: inherit;
+  overflow: hidden;
+}
+
+/* HERO SECTION */
+
+.privacy-hero {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 75px 20px;
+  background: linear-gradient(
+    120deg,
+    #101b63 0%,
+    #142d8f 55%,
+    #159fc1 100%
+  );
+  text-align: center;
+  overflow: hidden;
+}
+
+.privacy-hero::before,
+.privacy-hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255,255,255,0.13);
+  border-radius: 50%;
+}
+
+.privacy-hero::before {
+  width: 400px;
+  height: 400px;
+  top: -200px;
+  left: -100px;
+}
+
+.privacy-hero::after {
+  width: 500px;
+  height: 500px;
+  bottom: -350px;
+  right: -100px;
+}
+
+.privacy-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 80% 20%,
+    rgba(21, 159, 193, 0.25),
+    transparent 45%
+  );
+}
+
+.privacy-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.privacy-eyebrow {
+  display: inline-block;
+  color: #7be5f1;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.privacy-hero h1 {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+
+.privacy-hero h1 span {
+  color: #53d5e6;
+}
+
+.privacy-hero-content > p {
+  max-width: 650px;
+  margin: auto;
+  color: rgba(255,255,255,0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.privacy-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.privacy-breadcrumb a {
+  color: #7be5f1;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.privacy-breadcrumb a:hover {
+  color: #ffffff;
+}
+
+/* MAIN SECTION */
+
+.privacy-main {
+  padding: 75px 20px 90px;
+  background: #ffffff;
+}
+
+.privacy-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* INTRO CARD */
+
+.privacy-intro-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 35px;
+  background: #effafb;
+  border: 1px solid #d9f1f3;
+  border-radius: 18px;
+  margin-bottom: 55px;
+}
+
+.privacy-intro-icon {
+  min-width: 65px;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #142d8f,
+    #159fc1
+  );
+  color: #ffffff;
+  font-size: 27px;
+  border-radius: 16px;
+}
+
+.privacy-small-label {
+  display: block;
+  color: #159fc1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.privacy-intro-card h2 {
+  color: #142d8f;
+  font-size: 25px;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.privacy-intro-card p {
+  color: #555d69;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 15px;
+}
+
+.privacy-updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #142d8f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* CONTENT LAYOUT */
+
+.privacy-layout {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  align-items: start;
+  gap: 45px;
+}
+
+/* SIDEBAR */
+
+.privacy-sidebar {
+  position: sticky;
+  top: 110px;
+  padding: 25px;
+  border: 1px solid #e8edf2;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(20,45,143,0.06);
+}
+
+.privacy-sidebar h3 {
+  color: #142d8f;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 20px;
+}
+
+.privacy-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.privacy-sidebar ul li {
+  margin-bottom: 5px;
+}
+
+.privacy-sidebar ul li a {
+  display: block;
+  color: #555d69;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 12px;
+  border-left: 3px solid transparent;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.privacy-sidebar ul li a:hover {
+  color: #142d8f;
+  background: #effafb;
+  border-left-color: #159fc1;
+  padding-left: 17px;
+}
+
+/* SIDEBAR HELP */
+
+.privacy-sidebar-help {
+  margin-top: 30px;
+  padding: 20px;
+  background: linear-gradient(
+    135deg,
+    #142d8f,
+    #159fc1
+  );
+  border-radius: 12px;
+  color: #ffffff;
+}
+
+.privacy-sidebar-help > i {
+  font-size: 25px;
+  margin-bottom: 12px;
+  color: #7be5f1;
+}
+
+.privacy-sidebar-help h4 {
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.privacy-sidebar-help p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.85);
+  margin: 0 0 15px;
+}
+
+.privacy-sidebar-help a {
+  display: inline-block;
+  color: #142d8f;
+  background: #ffffff;
+  padding: 9px 17px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.privacy-sidebar-help a:hover {
+  background: #7be5f1;
+}
+
+/* POLICY CONTENT */
+
+.privacy-content {
+  min-width: 0;
+}
+
+.privacy-section {
+  padding: 0 0 30px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e9edf2;
+  scroll-margin-top: 110px;
+}
+
+.privacy-section h2 {
+  color: #142d8f;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 15px;
+  line-height: 1.4;
+}
+
+.privacy-section p {
+  color: #555d69;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.privacy-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+
+.privacy-section ul li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #555d69;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.privacy-section ul li i {
+  color: #159fc1;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* BOTTOM NOTE */
+
+.privacy-bottom-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px;
+  background: #effafb;
+  border: 1px solid #d9f1f3;
+  border-radius: 14px;
+}
+
+.privacy-bottom-note > i {
+  color: #159fc1;
+  font-size: 27px;
+  margin-top: 4px;
+}
+
+.privacy-bottom-note h3 {
+  color: #142d8f;
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.privacy-bottom-note p {
+  color: #555d69;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+  .privacy-layout {
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+  }
+
+  .privacy-sidebar {
+    padding: 18px;
+  }
+
+  .privacy-main {
+    padding: 55px 20px 70px;
+  }
+}
+
+@media (max-width: 767px) {
+  .privacy-hero {
+    min-height: 290px;
+    padding: 60px 20px;
+  }
+
+  .privacy-hero h1 {
+    font-size: 37px;
+  }
+
+  .privacy-hero-content > p {
+    font-size: 13px;
+  }
+
+  .privacy-main {
+    padding: 40px 16px 55px;
+  }
+
+  .privacy-intro-card {
+    flex-direction: column;
+    padding: 23px;
+    gap: 18px;
+    margin-bottom: 35px;
+  }
+
+  .privacy-intro-card h2 {
+    font-size: 21px;
+  }
+
+  .privacy-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .privacy-sidebar {
+    position: static;
+    width: 100%;
+  }
+
+  .privacy-sidebar ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px 10px;
+  }
+
+  .privacy-sidebar ul li {
+    margin: 0;
+  }
+
+  .privacy-sidebar ul li a {
+    font-size: 12px;
+    padding: 9px 7px;
+  }
+
+  .privacy-sidebar-help {
+    margin-top: 20px;
+  }
+
+  .privacy-content {
+    width: 100%;
+  }
+
+  .privacy-section {
+    padding-bottom: 23px;
+    margin-bottom: 23px;
+  }
+
+  .privacy-section h2 {
+    font-size: 19px;
+  }
+
+  .privacy-section p,
+  .privacy-section ul li {
+    font-size: 13px;
+  }
+
+  .privacy-bottom-note {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .privacy-hero h1 {
+    font-size: 32px;
+  }
+
+  .privacy-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .privacy-sidebar ul {
+    grid-template-columns: 1fr;
+  }
+
+  .privacy-intro-card {
+    padding: 19px;
+  }
+
+  .privacy-bottom-note {
+    gap: 12px;
+  }
+}

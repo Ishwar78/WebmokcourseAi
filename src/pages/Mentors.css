@@ -1,0 +1,676 @@
+
+/* =========================================
+   MENTORS PAGE - GLOBAL
+========================================= */
+
+.mentors-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #080808;
+  overflow: hidden;
+  font-family: "Montserrat", sans-serif;
+}
+
+.mentors-page * {
+  box-sizing: border-box;
+}
+
+.mentors-hero {
+  width: 100%;
+  min-height: 100vh;
+  padding: 15px 25px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.mentors-heading {
+  width: 100%;
+  max-width: 750px;
+  text-align: center;
+  margin: 0 auto 65px;
+  position: relative;
+  z-index: 2;
+}
+
+.mentors-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 20px;
+  border-radius: 30px;
+  background: rgba(11, 12, 114, 0.07);
+  border: 1px solid rgba(11, 12, 114, 0.15);
+  color: #0b0c72;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.mentors-heading h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 0 0 18px;
+  color: #080808;
+}
+
+.mentors-heading h1 span {
+  color: #0b0c72;
+}
+
+.mentors-heading p {
+  max-width: 620px;
+  margin: auto;
+  color: #555b66;
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 500;
+}
+
+/* =========================================
+   MENTORS CAROUSEL
+========================================= */
+
+.mentors-carousel {
+  position: relative;
+  width: min(1250px, 100%);
+  height: 600px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mentors-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+/* =========================================
+   MENTOR CARD
+========================================= */
+
+.mentor-card {
+  position: absolute;
+  width: 435px;
+  height: 550px;
+  border-radius: 28px;
+  background: #ffffff;
+  border: 2px solid rgba(11, 12, 114, 0.20);
+  color: #080808;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  box-shadow: 0 15px 45px rgba(11, 12, 114, 0.10);
+
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.65s ease,
+    opacity 0.65s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+/* Center Active Card */
+
+.mentor-card.active {
+  z-index: 3;
+  transform: translateX(0) scale(1);
+  opacity: 1;
+  filter: blur(0);
+  border: 2px solid #0b0c72;
+  box-shadow:
+    0 25px 65px rgba(11, 12, 114, 0.18),
+    0 0 0 5px rgba(11, 12, 114, 0.04);
+}
+
+/* Left Card */
+
+.mentor-card.left {
+  z-index: 2;
+  transform: translateX(-76%) scale(0.86);
+  opacity: 0.55;
+  filter: blur(2px);
+  border-color: rgba(11, 12, 114, 0.15);
+  cursor: pointer;
+}
+
+/* Right Card */
+
+.mentor-card.right {
+  z-index: 2;
+  transform: translateX(76%) scale(0.86);
+  opacity: 0.55;
+  filter: blur(2px);
+  border-color: rgba(11, 12, 114, 0.15);
+  cursor: pointer;
+}
+
+/* =========================================
+   DESIGNATION BADGE
+========================================= */
+
+.mentor-role {
+  position: relative;
+  z-index: 2;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  max-width: 90%;
+  padding: 13px 28px;
+
+  background: #0b0c72;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 7px 18px rgba(11, 12, 114, 0.20);
+}
+
+/* =========================================
+   MENTOR PROFILE IMAGE
+========================================= */
+
+.mentor-image-wrapper {
+  width: 185px;
+  height: 185px;
+  flex-shrink: 0;
+
+  margin-top: 25px;
+  padding: 6px;
+
+  border-radius: 50%;
+  background: #ffffff;
+
+  border: 3px solid #0b0c72;
+
+  box-shadow:
+    0 0 0 6px rgba(11, 12, 114, 0.07),
+    0 10px 30px rgba(11, 12, 114, 0.13);
+
+  overflow: hidden;
+}
+
+.mentor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+}
+
+/* =========================================
+   MENTOR INFORMATION
+========================================= */
+
+.mentor-information {
+  width: 100%;
+  flex: 1;
+
+  padding: 17px 30px 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.mentor-information h2 {
+  color: #0b0c72;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 3px 0 10px;
+}
+
+.mentor-information p {
+  max-width: 350px;
+  margin: 0 auto;
+
+  color: #626b79;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+/* =========================================
+   MENTOR STATISTICS
+========================================= */
+
+.mentor-stats {
+  width: 100%;
+  min-height: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 18px;
+
+  background: #f5f7ff;
+  border-top: 1px solid rgba(11, 12, 114, 0.15);
+}
+
+.mentor-stat {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.mentor-stat-icon {
+  color: #0b0c72;
+  font-size: 23px;
+  line-height: 1.2;
+}
+
+.mentor-stat strong {
+  color: #0b0c72;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.mentor-stat small {
+  color: #727b8a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.mentor-stat-divider {
+  width: 1px;
+  height: 48px;
+  background: rgba(11, 12, 114, 0.18);
+}
+
+/* =========================================
+   CAROUSEL ARROWS
+========================================= */
+
+.mentor-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #0b0c72;
+  border-radius: 50%;
+
+  background: #0b0c72;
+  color: #ffffff;
+
+  font-size: 19px;
+  cursor: pointer;
+
+  transform: translateY(-50%);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.mentor-arrow:hover {
+  background: #180267;
+  border-color: #180267;
+  box-shadow: 0 8px 22px rgba(11, 12, 114, 0.25);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.mentor-arrow:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.mentor-prev {
+  left: 3%;
+}
+
+.mentor-next {
+  right: 3%;
+}
+
+/* =========================================
+   PAGINATION DOTS
+========================================= */
+
+.mentor-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.mentor-pagination button {
+  width: 10px;
+  height: 10px;
+
+  padding: 0;
+  border: none;
+  border-radius: 30px;
+
+  background: #c5c9d8;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.mentor-pagination button:hover {
+  background: #0b0c72;
+}
+
+.mentor-pagination button.active {
+  width: 34px;
+  background: #0b0c72;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .mentors-hero {
+    padding: 75px 20px;
+  }
+
+  .mentors-carousel {
+    height: 550px;
+  }
+
+  .mentor-card {
+    width: 390px;
+    height: 510px;
+  }
+
+  .mentor-card.left {
+    transform: translateX(-67%) scale(0.82);
+  }
+
+  .mentor-card.right {
+    transform: translateX(67%) scale(0.82);
+  }
+
+  .mentor-image-wrapper {
+    width: 165px;
+    height: 165px;
+  }
+
+  .mentor-prev {
+    left: 1%;
+  }
+
+  .mentor-next {
+    right: 1%;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+  .mentors-heading {
+    margin-bottom: 35px;
+  }
+
+  .mentors-heading h1 {
+    font-size: 39px;
+  }
+
+  .mentors-carousel {
+    height: 520px;
+  }
+
+  .mentor-card {
+    width: 360px;
+    height: 490px;
+  }
+
+  .mentor-card.left {
+    transform: translateX(-83%) scale(0.78);
+    opacity: 0.28;
+  }
+
+  .mentor-card.right {
+    transform: translateX(83%) scale(0.78);
+    opacity: 0.28;
+  }
+
+  .mentor-image-wrapper {
+    width: 155px;
+    height: 155px;
+  }
+
+  .mentor-information h2 {
+    font-size: 27px;
+  }
+
+  .mentor-information p {
+    font-size: 14px;
+  }
+
+  .mentor-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .mentors-page {
+    overflow: hidden;
+  }
+
+  .mentors-hero {
+    min-height: auto;
+    padding: 65px 12px 75px;
+  }
+
+  .mentors-heading {
+    margin-bottom: 30px;
+    padding: 0 8px;
+  }
+
+  .mentors-eyebrow {
+    font-size: 10px;
+    padding: 8px 15px;
+    letter-spacing: 1.5px;
+  }
+
+  .mentors-heading h1 {
+    font-size: 33px;
+    letter-spacing: -1px;
+  }
+
+  .mentors-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .mentors-carousel {
+    height: 490px;
+    width: 100%;
+  }
+
+  .mentors-stage {
+    width: 100%;
+  }
+
+  .mentor-card {
+    width: min(86vw, 350px);
+    height: 455px;
+    border-radius: 24px;
+  }
+
+  .mentor-card.active {
+    transform: translateX(0) scale(1);
+  }
+
+  .mentor-card.left {
+    transform: translateX(-92%) scale(0.75);
+    opacity: 0.18;
+  }
+
+  .mentor-card.right {
+    transform: translateX(92%) scale(0.75);
+    opacity: 0.18;
+  }
+
+  .mentor-role {
+    padding: 10px 19px;
+    font-size: 10px;
+    letter-spacing: 0.4px;
+  }
+
+  .mentor-image-wrapper {
+    width: 140px;
+    height: 140px;
+    margin-top: 22px;
+    padding: 5px;
+  }
+
+  .mentor-information {
+    padding: 13px 18px;
+  }
+
+  .mentor-information h2 {
+    font-size: 25px;
+    margin-bottom: 7px;
+  }
+
+  .mentor-information p {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .mentor-stats {
+    min-height: 82px;
+    padding: 10px;
+  }
+
+  .mentor-stat-icon {
+    font-size: 20px;
+  }
+
+  .mentor-stat strong {
+    font-size: 18px;
+  }
+
+  .mentor-stat small {
+    font-size: 10px;
+  }
+
+  .mentor-stat-divider {
+    height: 38px;
+  }
+
+  .mentor-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .mentor-prev {
+    left: 0;
+  }
+
+  .mentor-next {
+    right: 0;
+  }
+
+  .mentor-pagination {
+    margin-top: 15px;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .mentors-heading h1 {
+    font-size: 29px;
+  }
+
+  .mentors-carousel {
+    height: 465px;
+  }
+
+  .mentor-card {
+    width: 84vw;
+    height: 435px;
+  }
+
+  .mentor-image-wrapper {
+    width: 125px;
+    height: 125px;
+  }
+
+  .mentor-information h2 {
+    font-size: 22px;
+  }
+
+  .mentor-information p {
+    font-size: 12px;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.mentor-arrow:focus-visible,
+.mentor-pagination button:focus-visible {
+  outline: 3px solid #35b8ff;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mentor-card,
+  .mentor-arrow,
+  .mentor-pagination button {
+    transition: none;
+  }
+}

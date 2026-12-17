@@ -1,0 +1,342 @@
+.admin-hero-video-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-hero-video-header {
+  background: #0b0c10;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.admin-hero-video-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #4bd2ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.admin-hero-video-header h1 {
+  margin: 8px 0 6px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.admin-hero-video-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.admin-hero-video-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-hero-video-alert.success {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #6ee7b7;
+}
+
+.admin-hero-video-alert.error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+}
+
+.admin-hero-video-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.9fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.admin-hero-video-preview-card,
+.admin-hero-video-form {
+  background: #0b0c10;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.admin-hero-video-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-hero-video-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.admin-hero-video-badge.custom {
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+}
+
+.admin-hero-video-badge.default {
+  background: rgba(75, 210, 255, 0.15);
+  color: #7ee2ff;
+}
+
+.admin-hero-video-badge.pending {
+  background: rgba(245, 20, 176, 0.18);
+  color: #ff8be0;
+}
+
+.admin-hero-video-card-top h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-hero-video-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-hero-edit-btn,
+.admin-hero-delete-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-hero-edit-btn {
+  border: 1px solid rgba(75, 210, 255, 0.3);
+  background: rgba(75, 210, 255, 0.1);
+  color: #7ee2ff;
+}
+
+.admin-hero-edit-btn:hover {
+  background: rgba(75, 210, 255, 0.2);
+}
+
+.admin-hero-delete-btn {
+  border: 1px solid rgba(255, 92, 114, 0.28);
+  background: rgba(255, 92, 114, 0.12);
+  color: #ff8ea0;
+}
+
+.admin-hero-delete-btn:hover:not(:disabled) {
+  background: rgba(255, 92, 114, 0.22);
+}
+
+.admin-hero-delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-hero-video-player-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #14151a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  place-items: center;
+}
+
+.admin-hero-video-player-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.admin-hero-video-loading {
+  color: #9ba1ad;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-hero-video-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #9ba1ad;
+  font-size: 12px;
+}
+
+.admin-hero-video-meta strong {
+  color: #ffffff;
+}
+
+.admin-hero-video-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-hero-video-form h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-hero-video-form-sub {
+  margin: -6px 0 2px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.admin-hero-field {
+  background: #16181f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-hero-field:focus-within {
+  border-color: rgba(75, 210, 255, 0.45);
+}
+
+.admin-hero-field span {
+  color: #9ba1ad;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin-hero-field input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.admin-hero-upload-box {
+  position: relative;
+  border: 1.5px dashed rgba(75, 210, 255, 0.35);
+  border-radius: 14px;
+  padding: 24px 16px;
+  background: #14151a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.admin-hero-upload-box:hover {
+  border-color: #4bd2ff;
+  background: #191b22;
+}
+
+.admin-hero-upload-box input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.admin-hero-upload-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(75, 210, 255, 0.14);
+  color: #4bd2ff;
+  display: grid;
+  place-items: center;
+}
+
+.admin-hero-upload-box strong {
+  color: #ffffff;
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.admin-hero-upload-box span {
+  color: #9ba1ad;
+  font-size: 11px;
+}
+
+.admin-hero-clear-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #16181f;
+  color: #d0d3dc;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-hero-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 20px;
+  background: #180267;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.admin-hero-submit-btn:hover:not(:disabled) {
+  background: #0b0c72;
+}
+
+.admin-hero-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 960px) {
+  .admin-hero-video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

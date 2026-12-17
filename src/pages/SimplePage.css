@@ -1,0 +1,163 @@
+.simple-page {
+    min-height: 72vh;
+    padding: 100px 32px 120px;
+    background: #ffffff;
+}
+
+.simple-page-hero {
+    width: min(850px, 100%);
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.simple-page-hero h1 {
+    color: #080808;
+    font: 800 clamp(40px, 5vw, 64px)/1.08 Montserrat, sans-serif;
+    letter-spacing: -.05em;
+    margin: 18px 0;
+}
+
+.simple-page-hero p {
+    color: rgba(0, 0, 0, 0.78);
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+.simple-cards {
+    width: min(1120px, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.simple-cards article,
+.simple-form-card {
+    padding: 30px;
+    border: 1px solid #e0e8ef;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .94);
+    color: #10131b;
+    box-shadow: 0 15px 35px rgba(8, 24, 38, .18);
+}
+
+.simple-cards article>span {
+    color: #0789a9;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .15em;
+}
+
+.simple-cards h2 {
+    font: 800 24px Montserrat, sans-serif;
+    margin: 14px 0 10px;
+}
+
+.simple-cards p {
+    min-height: 70px;
+    color: #738090;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.simple-cards .button {
+    margin-top: 14px;
+    background: #0b0c72;
+    color: #ffffff;
+    border-color: #0b0c72;
+}
+
+.simple-cards .button:hover {
+    background: #180267;
+    border-color: #180267;
+    color: #ffffff;
+}
+
+.highlight-plan {
+    border-color: #50cde7 !important;
+    box-shadow: 0 18px 40px rgba(32, 194, 232, .13) !important;
+}
+
+.simple-form-card {
+    width: min(570px, 100%);
+    margin: auto;
+}
+
+.simple-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.simple-form-card label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: #334252;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.simple-form-card input,
+.simple-form-card textarea,
+.simple-form-card select {
+    border: 1px solid #dbe4eb;
+    border-radius: 9px;
+    background: #f8fafc;
+    padding: 13px;
+    outline: none;
+    font-size: 15px;
+}
+
+.simple-form-card input:focus,
+.simple-form-card textarea:focus,
+.simple-form-card select:focus {
+    border-color: #20c2e8;
+}
+
+.simple-form-card .button {
+    gap: 9px;
+    background: #180267;
+    color: #ffffff;
+    border-color: #180267;
+}
+
+.simple-form-card .button:hover {
+    background: #0b0c72;
+    border-color: #0b0c72;
+    color: #ffffff;
+}
+
+.form-helper {
+    color: #778392;
+    font-size: 13px;
+}
+
+.form-helper a,
+.text-link {
+    color: #0789a9;
+    font-weight: 700;
+}
+
+.text-link {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 14px;
+}
+
+@media(max-width:760px) {
+    .simple-page {
+        padding: 70px 20px 85px;
+    }
+
+    .simple-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .simple-cards p {
+        min-height: 0;
+    }
+}

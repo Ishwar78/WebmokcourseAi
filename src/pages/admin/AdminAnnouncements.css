@@ -1,0 +1,242 @@
+.admin-announcements-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-ann-header,
+.admin-ann-form,
+.admin-ann-list-wrap {
+  background: #0b0c10;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.admin-ann-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #4bd2ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.admin-ann-header h1 {
+  margin: 8px 0 6px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.admin-ann-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.admin-ann-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-ann-alert.success {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #6ee7b7;
+}
+
+.admin-ann-alert.error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+}
+
+.admin-ann-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-ann-form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-ann-form-head h2,
+.admin-ann-list-wrap h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-ann-cancel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #16181f;
+  color: #d0d3dc;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-ann-field {
+  background: #16181f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-ann-field:focus-within {
+  border-color: rgba(75, 210, 255, 0.45);
+}
+
+.admin-ann-field span {
+  color: #9ba1ad;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin-ann-field input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.admin-ann-submit {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 20px;
+  background: #180267;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-ann-submit:hover:not(:disabled) {
+  background: #0b0c72;
+}
+
+.admin-ann-list-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-ann-empty {
+  color: #9ba1ad;
+  font-size: 13px;
+}
+
+.admin-ann-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-ann-card {
+  background: #14151a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-ann-card-text {
+  flex: 1;
+  min-width: 220px;
+}
+
+.admin-ann-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.admin-ann-badge.active {
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+}
+
+.admin-ann-badge.inactive {
+  background: rgba(255, 255, 255, 0.1);
+  color: #9ba1ad;
+}
+
+.admin-ann-card-text p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.admin-ann-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-ann-toggle-btn,
+.admin-ann-edit-btn,
+.admin-ann-delete-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-ann-toggle-btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1a1c24;
+  color: #d0d3dc;
+}
+
+.admin-ann-edit-btn {
+  border: 1px solid rgba(75, 210, 255, 0.25);
+  background: rgba(75, 210, 255, 0.1);
+  color: #7ee2ff;
+}
+
+.admin-ann-delete-btn {
+  border: 1px solid rgba(255, 92, 114, 0.25);
+  background: rgba(255, 92, 114, 0.1);
+  color: #ff8ea0;
+}
+

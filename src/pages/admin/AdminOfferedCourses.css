@@ -1,0 +1,319 @@
+.admin-offered-courses-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-oc-header,
+.admin-oc-form,
+.admin-oc-list-wrap {
+  background: #0b0c10;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.admin-oc-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #4bd2ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.admin-oc-header h1 {
+  margin: 8px 0 6px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.admin-oc-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.admin-oc-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-oc-alert.success {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #6ee7b7;
+}
+
+.admin-oc-alert.error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+}
+
+.admin-oc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-oc-form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-oc-form-head h2,
+.admin-oc-list-head h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-oc-cancel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #16181f;
+  color: #d0d3dc;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-oc-field {
+  background: #16181f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-oc-field:focus-within {
+  border-color: rgba(75, 210, 255, 0.45);
+}
+
+.admin-oc-field span {
+  color: #9ba1ad;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.admin-oc-field input,
+.admin-oc-field textarea {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.admin-oc-upload-box {
+  position: relative;
+  border: 1.5px dashed rgba(75, 210, 255, 0.35);
+  border-radius: 14px;
+  padding: 24px 16px;
+  background: #14151a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.admin-oc-upload-box:hover {
+  border-color: #4bd2ff;
+  background: #191b22;
+}
+
+.admin-oc-upload-box input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.admin-oc-upload-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(75, 210, 255, 0.14);
+  color: #4bd2ff;
+  display: grid;
+  place-items: center;
+}
+
+.admin-oc-upload-box strong {
+  color: #ffffff;
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.admin-oc-upload-box span {
+  color: #9ba1ad;
+  font-size: 11px;
+}
+
+.admin-oc-preview {
+  max-width: 360px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin-oc-preview video {
+  width: 100%;
+  display: block;
+}
+
+.admin-oc-submit {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 20px;
+  background: #180267;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.admin-oc-submit:hover:not(:disabled) {
+  background: #0b0c72;
+}
+
+.admin-oc-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-oc-list-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-oc-empty {
+  color: #9ba1ad;
+  font-size: 13px;
+}
+
+.admin-oc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-oc-card {
+  background: #14151a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-oc-player {
+  aspect-ratio: 16 / 9;
+  background: #0b0c10;
+}
+
+.admin-oc-player video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.admin-oc-card-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.admin-oc-card-body h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.admin-oc-card-body p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.admin-oc-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: #8b8f9a;
+  font-size: 11px;
+}
+
+.admin-oc-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 6px;
+}
+
+.admin-oc-edit-btn,
+.admin-oc-delete-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-oc-edit-btn {
+  border: 1px solid rgba(75, 210, 255, 0.25);
+  background: rgba(75, 210, 255, 0.1);
+  color: #7ee2ff;
+}
+
+.admin-oc-delete-btn {
+  border: 1px solid rgba(255, 92, 114, 0.25);
+  background: rgba(255, 92, 114, 0.1);
+  color: #ff8ea0;
+}
+
+@media (max-width: 820px) {
+  .admin-oc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

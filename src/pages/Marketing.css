@@ -1,0 +1,1654 @@
+
+/* =========================================
+   MARKETING PAGE
+========================================= */
+
+.marketing-page {
+  width: 100%;
+  min-height: 100vh;
+  overflow: visible;
+  color: #080808;
+  font-family: "Montserrat", sans-serif;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.marketing-page *,
+.marketing-page *::before,
+.marketing-page *::after {
+  box-sizing: border-box;
+}
+
+.marketing-page button,
+.marketing-page input,
+.marketing-page select,
+.marketing-page textarea {
+  font-family: inherit;
+}
+
+.marketing-container {
+  width: min(1500px, calc(100% - 70px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.marketing-main-section {
+  padding: 65px 0 85px;
+  background: #ffffff;
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.marketing-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.8fr)
+    minmax(345px, 0.82fr);
+  align-items: stretch;
+  gap: 30px;
+}
+
+.marketing-courses-left {
+  min-width: 0;
+  height: auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.marketing-section-heading {
+  margin-bottom: 27px;
+}
+
+.marketing-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #0b0c72;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 13px;
+}
+
+.marketing-section-heading h2 {
+  color: #080808;
+  font-size: clamp(30px, 3vw, 41px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+  margin: 0 0 13px;
+}
+
+.marketing-section-heading h2 span {
+  color: #0f98c6;
+}
+
+.marketing-section-heading > p {
+  color: rgba(0, 0, 0, 0.78);
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0;
+}
+
+/* =========================================
+   COURSES GRID
+========================================= */
+
+.marketing-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  align-items: stretch;
+}
+
+/* =========================================
+   COURSE CARD
+   LEFT IMAGE + RIGHT CONTENT
+========================================= */
+
+.marketing-course-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 145px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+
+  padding: 0;
+
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  border: 1px solid rgba(0, 0, 0, 0.04);
+
+  box-shadow: 0 8px 24px rgba(0, 20, 30, 0.15);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.marketing-course-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(54, 213, 231, 0.48);
+
+  box-shadow: 0 15px 35px rgba(0, 20, 30, 0.20);
+}
+
+/* =========================================
+   LEFT COURSE IMAGE
+   FULL CARD HEIGHT
+========================================= */
+
+.marketing-course-icon {
+  width: 105px;
+  min-width: 105px;
+
+  height: auto;
+  min-height: 145px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: #f5fbfc;
+
+  border-radius: 0;
+}
+
+.marketing-course-icon img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  min-height: 145px;
+
+  padding: 9px;
+
+  object-fit: contain;
+
+  transition: transform 0.35s ease;
+}
+
+.marketing-course-card:hover .marketing-course-icon img {
+  transform: scale(1.08);
+}
+
+/* =========================================
+   RIGHT COURSE CONTENT
+========================================= */
+
+.marketing-course-content {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 15px 13px;
+}
+
+.marketing-course-title {
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 9px;
+}
+
+.marketing-course-title h3 {
+  color: #080808;
+
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.4;
+
+  margin: 0;
+
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   COURSE DESCRIPTION
+========================================= */
+
+.marketing-course-description {
+  width: 100%;
+
+  color: #080808;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.7;
+
+  margin: 0;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+/* =========================================
+   BOTTOM COURSE NOTE
+========================================= */
+
+.marketing-course-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 18px;
+
+  margin-top: 24px;
+
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.09);
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.marketing-note-icon {
+  width: 43px;
+  height: 43px;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  display: grid;
+  place-items: center;
+
+  color: #073b42;
+  background: #8ce9dc;
+}
+
+.marketing-course-note strong {
+  display: block;
+
+  color: #080808;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  margin-bottom: 5px;
+}
+
+.marketing-course-note p {
+  color: #080808;
+
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 500;
+
+  margin: 0;
+}
+
+/* =========================================
+   RIGHT FORM COLUMN
+========================================= */
+
+.marketing-form-column {
+  min-width: 0;
+
+  align-self: stretch;
+
+  margin-top: 137px;
+
+  position: relative;
+  height: auto;
+}
+
+/* =========================================
+   STICKY INQUIRY SIDEBAR
+========================================= */
+
+.marketing-inquiry-sidebar {
+  position: sticky;
+  top: 100px;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  border: 1px solid rgba(0, 0, 1, 1);
+
+  box-shadow: 0 18px 50px rgba(0, 20, 35, 0.15);
+
+  z-index: 5;
+}
+
+/* =========================================
+   FORM HEADER
+========================================= */
+
+.marketing-form-header {
+  margin-bottom: 23px;
+}
+
+.marketing-form-label {
+  display: block;
+
+  color: #50d8d5;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+
+  margin-bottom: 11px;
+}
+
+.marketing-form-header h2 {
+  color: #080808;
+
+  font-size: 27px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+
+  margin: 0 0 10px;
+}
+
+.marketing-form-header h2 span {
+  color: #45d4e6;
+}
+
+.marketing-form-header > p {
+  color: #777777;
+
+  font-size: 13px;
+  line-height: 1.75;
+
+  margin: 0;
+}
+
+/* =========================================
+   INQUIRY FORM
+========================================= */
+
+.marketing-inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.marketing-form-field {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  min-width: 0;
+}
+
+.marketing-form-field label {
+  color: #080808;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* =========================================
+   INPUT BORDER STYLING
+========================================= */
+
+.marketing-form-field input,
+.marketing-form-field select,
+.marketing-form-field textarea {
+  width: 100%;
+  min-width: 0;
+
+  padding: 12px 16px;
+
+  color: #080808;
+  background: #ffffff;
+
+  border: 1.5px solid #d5d9e0 !important;
+
+  outline: none;
+
+  border-radius: 9px;
+
+  font-size: 14px;
+
+  transition: all 0.25s ease;
+}
+
+.marketing-form-field input {
+  height: 48px;
+}
+
+.marketing-form-field input::placeholder,
+.marketing-form-field textarea::placeholder {
+  color: #9297a1;
+}
+
+.marketing-form-field select {
+  height: 48px;
+
+  color-scheme: light;
+
+  cursor: pointer;
+}
+
+.marketing-form-field select option {
+  color: #080808;
+  background: #ffffff;
+}
+
+.marketing-form-field textarea {
+  min-height: 100px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+/* INPUT HOVER */
+
+.marketing-form-field input:hover,
+.marketing-form-field select:hover,
+.marketing-form-field textarea:hover {
+  border-color: #aeb8c5 !important;
+}
+
+/* INPUT FOCUS */
+
+.marketing-form-field input:focus,
+.marketing-form-field select:focus,
+.marketing-form-field textarea:focus {
+  border-color: #42cfe5 !important;
+
+  outline: none;
+
+  box-shadow: 0 0 0 3px rgba(66, 207, 229, 0.12);
+}
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.marketing-form-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+  padding: 12px;
+
+  border-radius: 9px;
+
+  color: #16864b;
+
+  background: rgba(48, 201, 123, 0.09);
+
+  border: 1px solid rgba(48, 201, 123, 0.2);
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.marketing-form-success svg {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.marketing-submit-btn {
+  width: 100%;
+  min-height: 48px;
+
+  border: none;
+  border-radius: 9px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  color: #ffffff;
+
+  background: #180267;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.marketing-submit-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(57, 213, 213, 0.18);
+}
+
+/* =========================================
+   PRIVACY
+========================================= */
+
+.marketing-form-privacy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #0f0f0f;
+
+  font-size: 13px;
+}
+
+/* =========================================
+   FORM CALL NOW
+========================================= */
+
+.marketing-form-call {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 11px;
+
+  padding: 13px;
+
+  margin-top: 19px;
+
+  border-radius: 11px;
+
+  border: 1px solid rgba(66, 216, 213, 0.20);
+
+  background: rgba(66, 216, 213, 0.07);
+}
+
+.marketing-call-content {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  min-width: 0;
+}
+
+.marketing-call-content span {
+  color: #080808;
+
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.7px;
+}
+
+.marketing-call-content strong {
+  color: #080808;
+  font-size: 14px;
+}
+
+.marketing-form-call > a {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  color: #063d43;
+  background: #55ded6;
+
+  border-radius: 9px;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.marketing-form-call > a:hover {
+  transform: translateY(-3px);
+  background: #ffffff;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.marketing-bottom-cta {
+  padding: 65px 0;
+
+  background: #ffffff;
+
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.marketing-bottom-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+}
+
+.marketing-bottom-content > div:first-child > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0b0c72;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+
+  margin-bottom: 13px;
+}
+
+.marketing-bottom-content h2 {
+  max-width: 650px;
+
+  color: #080808;
+
+  font-size: clamp(25px, 3vw, 35px);
+  font-weight: 800;
+  line-height: 1.35;
+
+  margin: 0 0 10px;
+}
+
+.marketing-bottom-content p {
+  color: rgba(0, 0, 0, 0.78);
+
+  font-size: 14px;
+  margin: 0;
+}
+
+.marketing-bottom-buttons {
+  display: flex;
+  gap: 12px;
+
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+/* =========================================
+   BOTTOM CTA BUTTONS
+========================================= */
+
+.marketing-primary-btn,
+.marketing-call-btn {
+  min-height: 49px;
+
+  padding: 0 21px;
+
+  border-radius: 9px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.marketing-primary-btn {
+  color: #ffffff;
+
+  background: #0b0c72;
+
+  border: none;
+}
+
+.marketing-primary-btn:hover {
+  background: #180267;
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(11, 12, 114, 0.22);
+}
+
+.marketing-call-btn {
+  color: #ffffff;
+
+  background: #0b0c72;
+
+  border: 1px solid #0b0c72;
+}
+
+.marketing-call-btn:hover {
+  color: #ffffff;
+  background: #180267;
+  border-color: #180267;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1250px) {
+  .marketing-container {
+    width: calc(100% - 45px);
+  }
+
+  .marketing-layout {
+    grid-template-columns:
+      minmax(0, 1.55fr)
+      minmax(300px, 0.85fr);
+
+    gap: 22px;
+  }
+
+  .marketing-courses-grid {
+    gap: 13px;
+  }
+
+  .marketing-course-card {
+    min-height: 135px;
+  }
+
+  .marketing-course-icon {
+    width: 85px;
+    min-width: 85px;
+    min-height: 135px;
+  }
+
+  .marketing-course-icon img {
+    min-height: 135px;
+  }
+
+  .marketing-course-content {
+    padding: 12px 10px;
+  }
+
+  .marketing-course-title h3 {
+    font-size: 14px;
+  }
+
+  .marketing-course-description {
+    font-size: 12px;
+  }
+
+  .marketing-form-column {
+    margin-top: 137px;
+  }
+
+  .marketing-inquiry-sidebar {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .marketing-container {
+    width: calc(100% - 40px);
+  }
+
+  .marketing-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .marketing-courses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .marketing-course-card {
+    min-height: 140px;
+  }
+
+  .marketing-course-icon {
+    width: 100px;
+    min-width: 100px;
+    min-height: 140px;
+  }
+
+  .marketing-course-icon img {
+    min-height: 140px;
+  }
+
+  .marketing-course-content {
+    padding: 14px 12px;
+  }
+
+  .marketing-course-title h3 {
+    font-size: 16px;
+  }
+
+  .marketing-course-description {
+    font-size: 12px;
+  }
+
+  .marketing-form-column {
+    margin-top: 0;
+    align-self: auto;
+    height: auto;
+  }
+
+  .marketing-inquiry-sidebar {
+    position: relative;
+    top: auto;
+
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .marketing-bottom-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  .marketing-container {
+    width: calc(100% - 30px);
+  }
+
+  .marketing-main-section {
+    padding: 45px 0 60px;
+  }
+
+  .marketing-section-heading {
+    margin-bottom: 22px;
+  }
+
+  .marketing-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .marketing-section-heading > p {
+    font-size: 13px;
+  }
+
+  .marketing-courses-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .marketing-course-card {
+    min-height: 125px;
+  }
+
+  .marketing-course-icon {
+    width: 105px;
+    min-width: 105px;
+    min-height: 125px;
+  }
+
+  .marketing-course-icon img {
+    min-height: 125px;
+    padding: 7px;
+  }
+
+  .marketing-course-content {
+    padding: 13px 14px;
+  }
+
+  .marketing-course-title h3 {
+    font-size: 17px;
+  }
+
+  .marketing-course-description {
+    font-size: 13px;
+    min-height: auto;
+  }
+
+  .marketing-course-note {
+    padding: 13px;
+  }
+
+  .marketing-form-column {
+    margin-top: 0;
+    height: auto;
+  }
+
+  .marketing-inquiry-sidebar {
+    position: relative;
+    top: auto;
+    padding: 21px 16px;
+  }
+
+  .marketing-form-header h2 {
+    font-size: 26px;
+  }
+
+  .marketing-form-field label {
+    font-size: 13px;
+  }
+
+  .marketing-form-field input,
+  .marketing-form-field select,
+  .marketing-form-field textarea {
+    font-size: 13px;
+  }
+
+  .marketing-bottom-cta {
+    padding: 48px 0;
+  }
+
+  .marketing-bottom-content h2 {
+    font-size: 26px;
+  }
+
+  .marketing-bottom-buttons {
+    width: 100%;
+  }
+
+  .marketing-bottom-buttons > * {
+    flex: 1;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .marketing-course-icon {
+    width: 85px;
+    min-width: 85px;
+  }
+
+  .marketing-course-content {
+    padding: 11px;
+  }
+
+  .marketing-course-title h3 {
+    font-size: 15px;
+  }
+
+  .marketing-course-description {
+    font-size: 13px;
+  }
+
+  .marketing-bottom-buttons {
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .marketing-page *,
+  .marketing-page *::before,
+  .marketing-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================
+   HERO BANNER WITH JSX IMAGE
+========================================= */
+
+.marketing-hero-banner {
+  position: relative;
+  width: 100%;
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  padding: 58px 0;
+  overflow: hidden;
+  background: #0b0c10;
+}
+
+.marketing-hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.marketing-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    95deg,
+    rgba(8, 12, 28, 0.9) 0%,
+    rgba(11, 12, 114, 0.72) 55%,
+    rgba(8, 12, 28, 0.6) 100%
+  );
+}
+
+.marketing-hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.marketing-hero-banner .marketing-section-heading {
+  margin-bottom: 0;
+  max-width: 720px;
+}
+
+.marketing-hero-banner .marketing-eyebrow {
+  color: #4bd2ff;
+}
+
+.marketing-hero-banner .marketing-section-heading h1 {
+  color: #ffffff;
+  font-size: clamp(32px, 3.6vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+  margin: 0 0 12px;
+}
+
+.marketing-hero-banner .marketing-section-heading h1 span {
+  color: #4bd2ff;
+}
+
+.marketing-hero-banner .marketing-section-heading > p {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.marketing-main-section {
+  padding: 48px 0 85px;
+}
+
+.marketing-form-column {
+  margin-top: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PREMIUM DIGITAL MARKETING INTRO SECTION
+========================================= */
+
+.marketing-about-section {
+  position: relative;
+  padding: 100px 0;
+  background: #f7faff;
+  overflow: hidden;
+}
+
+.marketing-about-section::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: rgba(69, 212, 230, 0.08);
+  filter: blur(80px);
+  top: -180px;
+  left: -150px;
+  pointer-events: none;
+}
+
+.marketing-about-section::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: rgba(11, 12, 114, 0.045);
+  filter: blur(80px);
+  bottom: -150px;
+  right: -100px;
+  pointer-events: none;
+}
+
+.marketing-about-section .marketing-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   MAIN TWO COLUMN LAYOUT
+========================================= */
+
+.marketing-about-main {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.marketing-about-left {
+  max-width: 650px;
+}
+
+.marketing-about-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #0f98c6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 23px;
+}
+
+.marketing-label-line {
+  width: 35px;
+  height: 3px;
+  border-radius: 10px;
+  background: #45d4e6;
+}
+
+.marketing-about-left h2 {
+  color: #111a35;
+  font-size: clamp(34px, 3.5vw, 49px);
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+  font-weight: 800;
+  margin: 0 0 25px;
+}
+
+.marketing-about-left h2 span {
+  color: #0f98c6;
+}
+
+.marketing-about-text {
+  color: #080808;
+  font-size: 16px;
+  line-height: 2;
+  font-weight: 500;
+  margin: 0 0 17px;
+}
+
+/* =========================================
+   EXPLORE BUTTON
+========================================= */
+
+.marketing-about-explore {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 25px;
+  margin-top: 13px;
+  color: #ffffff;
+  background: #0b0c72;
+  border: 0;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(11, 12, 114, 0.16);
+  transition: 0.3s ease;
+}
+
+.marketing-about-explore:hover {
+  background: #0f98c6;
+  transform: translateY(-4px);
+  box-shadow: 0 13px 28px rgba(15, 152, 198, 0.25);
+}
+
+/* =========================================
+   RIGHT FEATURE PANEL
+========================================= */
+
+.marketing-about-right {
+  width: 100%;
+}
+
+.marketing-feature-panel {
+  position: relative;
+  padding: 34px 30px 24px;
+  border-radius: 22px;
+  background: linear-gradient(
+    145deg,
+    #101a3e 0%,
+    #0b0c55 55%,
+    #100b42 100%
+  );
+  overflow: hidden;
+  box-shadow: 0 25px 55px rgba(11, 12, 80, 0.17);
+}
+
+.marketing-feature-panel::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -90px;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(69, 212, 230, 0.18);
+  border-radius: 50%;
+}
+
+.marketing-feature-panel::after {
+  content: "";
+  position: absolute;
+  top: -65px;
+  right: -55px;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(69, 212, 230, 0.13);
+  border-radius: 50%;
+}
+
+/* =========================================
+   PANEL HEADER
+========================================= */
+
+.marketing-panel-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.marketing-panel-top span {
+  color: #45d4e6;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.marketing-panel-top h3 {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 9px 0 0;
+  letter-spacing: -0.5px;
+}
+
+.marketing-panel-sparkle {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  color: #45d4e6;
+  background: rgba(69, 212, 230, 0.12);
+  border: 1px solid rgba(69, 212, 230, 0.25);
+  border-radius: 14px;
+}
+
+/* =========================================
+   FEATURE LIST
+========================================= */
+
+.marketing-feature-list {
+  position: relative;
+  z-index: 1;
+  padding: 8px 0;
+}
+
+.marketing-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  transition: 0.25s ease;
+}
+
+.marketing-feature-item:last-child {
+  border-bottom: none;
+}
+
+.marketing-feature-item:hover {
+  transform: translateX(5px);
+}
+
+.marketing-feature-icon {
+  width: 45px;
+  min-width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  color: #45d4e6;
+  background: rgba(69, 212, 230, 0.11);
+  border: 1px solid rgba(69, 212, 230, 0.16);
+  border-radius: 12px;
+}
+
+.marketing-feature-item > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.marketing-feature-item h4 {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.marketing-feature-item p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.marketing-feature-arrow {
+  flex-shrink: 0;
+  color: #45d4e6;
+  opacity: 0.7;
+  transition: 0.25s ease;
+}
+
+.marketing-feature-item:hover .marketing-feature-arrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+/* =========================================
+   PANEL FOOTER
+========================================= */
+
+.marketing-panel-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #45d4e6;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.marketing-panel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #35d6a0;
+  box-shadow: 0 0 12px rgba(53, 214, 160, 0.6);
+}
+
+/* =========================================
+   BOTTOM HIGHLIGHT STRIP
+========================================= */
+
+.marketing-about-bottom {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 55px;
+  padding: 25px 30px;
+  border: 1px solid rgba(69, 212, 230, 0.25);
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 38, 75, 0.055);
+}
+
+.marketing-about-bottom-icon {
+  width: 53px;
+  min-width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  color: #0b0c72;
+  background: #e5f9fd;
+  border-radius: 13px;
+}
+
+.marketing-about-bottom-content {
+  flex: 1;
+}
+
+.marketing-about-bottom-content h3 {
+  color: #111a35;
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.marketing-about-bottom-content p {
+  color: #738092;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================================
+   BOTTOM BUTTON
+========================================= */
+
+.marketing-about-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  min-height: 47px;
+  padding: 0 19px;
+  color: #ffffff;
+  background: #0b0c72;
+  border: none;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.marketing-about-contact-btn:hover {
+  background: #0f98c6;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .marketing-about-section {
+    padding: 75px 0;
+  }
+
+  .marketing-about-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .marketing-about-left h2 {
+    font-size: 36px;
+  }
+
+  .marketing-feature-panel {
+    padding: 27px 22px 20px;
+  }
+
+  .marketing-feature-item {
+    gap: 11px;
+  }
+
+  .marketing-feature-item h4 {
+    font-size: 12px;
+  }
+
+  .marketing-feature-item p {
+    font-size: 10px;
+  }
+
+  .marketing-about-bottom {
+    margin-top: 40px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .marketing-about-section {
+    padding: 60px 0;
+  }
+
+  .marketing-about-main {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .marketing-about-left {
+    max-width: 100%;
+  }
+
+  .marketing-about-label {
+    font-size: 10px;
+    margin-bottom: 17px;
+  }
+
+  .marketing-about-left h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+  }
+
+  .marketing-about-text {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .marketing-about-explore {
+    min-height: 48px;
+    font-size: 13px;
+  }
+
+  .marketing-feature-panel {
+    padding: 25px 19px 20px;
+    border-radius: 17px;
+  }
+
+  .marketing-panel-top h3 {
+    font-size: 23px;
+  }
+
+  .marketing-feature-item {
+    padding: 17px 0;
+  }
+
+  .marketing-feature-item h4 {
+    font-size: 13px;
+  }
+
+  .marketing-feature-item p {
+    font-size: 10px;
+  }
+
+  .marketing-about-bottom {
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 14px;
+    margin-top: 32px;
+  }
+
+  .marketing-about-bottom-icon {
+    width: 45px;
+    min-width: 45px;
+    height: 45px;
+  }
+
+  .marketing-about-bottom-content {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .marketing-about-bottom-content h3 {
+    font-size: 14px;
+  }
+
+  .marketing-about-bottom-content p {
+    font-size: 11px;
+  }
+
+  .marketing-about-contact-btn {
+    width: 100%;
+    min-height: 45px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .marketing-about-left h2 {
+    font-size: 28px;
+  }
+
+  .marketing-feature-panel {
+    padding: 21px 14px;
+  }
+
+  .marketing-feature-icon {
+    width: 39px;
+    min-width: 39px;
+    height: 39px;
+  }
+
+  .marketing-feature-item {
+    gap: 9px;
+  }
+
+  .marketing-feature-item h4 {
+    font-size: 11px;
+  }
+
+  .marketing-feature-item p {
+    font-size: 9px;
+  }
+
+}
