@@ -23,6 +23,7 @@ import {
 } from "../lib/api";
 import { DEFAULT_CONTENT_BY_PAGE } from "../data/coursePageDefaults";
 import "./AITools.css";
+import Mentors from "./Mentors";
 
 /* =========================================
    AI TOOLS DATA
@@ -613,7 +614,9 @@ export default function AITools() {
           NEW AI TOOLS CONTENT SECTION
       ====================================== */}
 
-     
+     <Mentors />
+
+
 {/* =====================================
     PREMIUM AI INTRODUCTION SECTION
 ====================================== */}

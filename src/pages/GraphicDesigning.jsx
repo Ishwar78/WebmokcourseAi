@@ -33,6 +33,7 @@ import {
 } from "../lib/api";
 import { DEFAULT_CONTENT_BY_PAGE } from "../data/coursePageDefaults";
 import "./GraphicDesigning.css";
+import Mentors from "./Mentors";
 
 /* =========================================
    GRAPHIC DESIGNING TOOLS & COURSES
@@ -648,6 +649,11 @@ export default function GraphicDesigning() {
 
 
 {/* New Section */}
+
+
+<Mentors />
+
+
 
 
 {/* =====================================

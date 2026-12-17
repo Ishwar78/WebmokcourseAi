@@ -30,6 +30,7 @@ import {
 } from "../lib/api";
 import { DEFAULT_CONTENT_BY_PAGE } from "../data/coursePageDefaults";
 import "./WebDevelopment.css";
+import Mentors from "./Mentors";
 
 /* =========================================
    WEB DEVELOPMENT TOOLS & TECHNOLOGIES
@@ -609,7 +610,7 @@ export default function WebDevelopment() {
 
 {/* New Section */}
 
-
+<Mentors />
 
 {/* =====================================
     PREMIUM WEB DEVELOPMENT INTRO SECTION

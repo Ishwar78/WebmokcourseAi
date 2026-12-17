@@ -31,6 +31,7 @@ import {
 } from "../lib/api";
 import { DEFAULT_CONTENT_BY_PAGE } from "../data/coursePageDefaults";
 import "./VideoEditing.css";
+import Mentors from "./Mentors";
 
 /* =========================================
    VIDEO EDITING TOOLS DATA
@@ -684,6 +685,8 @@ export default function VideoEditing() {
 
 
 {/* New Section  */}
+
+<Mentors />
 
 
 {/* =====================================

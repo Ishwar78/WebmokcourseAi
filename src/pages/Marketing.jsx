@@ -18,6 +18,7 @@ import {
 } from "../lib/api";
 import { DEFAULT_CONTENT_BY_PAGE } from "../data/coursePageDefaults";
 import "./Marketing.css";
+import Mentors from "./Mentors";
 
 /* =========================================
    MARKETING COURSES
@@ -547,7 +548,7 @@ export default function Marketing() {
 
 {/* New Section  */}
 
-
+<Mentors />
 
 {/* =====================================
     PREMIUM DIGITAL MARKETING INTRO SECTION
